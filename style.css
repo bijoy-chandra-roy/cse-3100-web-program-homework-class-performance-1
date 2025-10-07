@@ -1,0 +1,45 @@
+* {
+  margin: 0;
+  padding: 0;
+}
+
+html, body{
+    height: 100%;
+}
+body {
+  background-color: antiquewhite;
+  font-family: "Poppins", sans-serif;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+form {
+  padding: 20px;
+  border-top: 8px solid yellow;
+
+  background-color: white;
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+  max-width: 500px;
+}
+
+.name{
+    display: flex;
+   gap: 20px;
+}
+
+.name input{
+    width: 100%;
+}
+
+button {
+  border: none;
+  background-color: yellow;
+}
+
+input, select, button{
+    padding: 10px;
+}
